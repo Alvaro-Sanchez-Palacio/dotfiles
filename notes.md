@@ -229,43 +229,4 @@ Space+`f` formats a JSON buffer with Prettier. This still works too:
 :%!python -m json.tool
 ```
 
-## Older notes
-
-The Manjaro steps (pacman, i3, urxvt, vim-plug) are on the `home` branch. They do not apply here.
-
-### Shell aliases
-
-```bash
-alias l='ls --color=auto'
-alias ll='ls -l --color=auto'
-alias la='ls -la --color=auto'
-```
-
-### Heroku
-
-```bash
-heroku spaces:info -s psatest
-heroku apps -A
-heroku git:clone -a <myapp>
-heroku audit-trail -e my-enterprise-account-name
-heroku pipelines:create -a my-app-staging
-heroku help <command>
-```
-
-### SSH and GitHub
-
-Generate a key and add it to GitHub:
-
-- https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
-- https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account
-
-```bash
-ssh-keyscan github.com >> ~/.ssh/known_hosts
-```
-
-### Figlet
-
-```bash
-sudo apt-get install figlet
-figlet <test>
-```
+The i3 config, X resources, ranger, fonts, Manjaro `.bashrc`, and the older Heroku and SSH notes stay on the `home` branch.
